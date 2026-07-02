@@ -1,0 +1,36 @@
+name: Smart City GIS Validation
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show Repository
+        run: |
+          echo "Repository Structure"
+          pwd
+          ls -R
+
+      - name: Verify Files
+        run: |
+          test -f README.md
+          echo "README Found"
+
+          test -f Module3.ipynb
+          echo "Module3 Notebook Found"
+
+          test -f Module5.ipynb
+          echo "Module5 Notebook Found"
+
+          test -f Module6.ipynb
+          echo "Module6 Notebook Found"
+
+      - name: Finish
+        run: echo "GIS Validation Completed Successfully!"
