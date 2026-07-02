@@ -1,0 +1,401 @@
+FacilityID,FacilityName,Category,Latitude,Longitude,City,Country,Status,Capacity
+FAC0001,Kampala Hospital 48,Police Station,0.322085,32.546474,Kampala,Uganda,Operational,712
+FAC0002,Gaborone Hospital 38,Fire Station,-24.67503,25.882517,Gaborone,Botswana,Operational,537
+FAC0003,Harare Hospital 36,School,-17.803564,31.053642,Harare,Zimbabwe,Under Maintenance,245
+FAC0004,Addis Ababa Park 18,Hospital,9.006484,38.723725,Addis Ababa,Ethiopia,Under Maintenance,368
+FAC0005,Lusaka School 14,Police Station,-15.427305,28.31081,Lusaka,Zambia,Under Maintenance,887
+FAC0006,Accra Park 17,Hospital,5.62669,-0.183341,Accra,Ghana,Under Maintenance,100
+FAC0007,Gaborone Police Station 41,Park,-24.589663,25.909311,Gaborone,Botswana,Operational,741
+FAC0008,Kampala Hospital 43,School,0.374903,32.631042,Kampala,Uganda,Operational,907
+FAC0009,Kampala Fire Station 18,Fire Station,0.361164,32.569003,Kampala,Uganda,Under Maintenance,383
+FAC0010,Kigali Police Station 45,Hospital,-1.933159,30.028999,Kigali,Rwanda,Operational,187
+FAC0011,Addis Ababa Fire Station 18,Park,8.952565,38.740187,Addis Ababa,Ethiopia,Operational,254
+FAC0012,Nairobi Police Station 26,Police Station,-1.32977,36.858537,Nairobi,Kenya,Under Maintenance,237
+FAC0013,Addis Ababa Fire Station 42,Fire Station,8.94489,38.721722,Addis Ababa,Ethiopia,Under Maintenance,784
+FAC0014,Harare Fire Station 38,Fire Station,-17.838966,31.083243,Harare,Zimbabwe,Operational,541
+FAC0015,Addis Ababa Hospital 49,Hospital,9.016713,38.723043,Addis Ababa,Ethiopia,Operational,831
+FAC0016,Lagos Park 5,Fire Station,6.512541,3.428818,Lagos,Nigeria,Under Maintenance,586
+FAC0017,Nairobi Hospital 44,Park,-1.261301,36.844083,Nairobi,Kenya,Under Maintenance,134
+FAC0018,Lusaka Fire Station 11,Fire Station,-15.437201,28.345026,Lusaka,Zambia,Under Maintenance,532
+FAC0019,Dar es Salaam Park 7,Police Station,-6.758187,39.209094,Dar es Salaam,Tanzania,Operational,176
+FAC0020,Accra School 35,Park,5.645566,-0.17707,Accra,Ghana,Under Maintenance,39
+FAC0021,Kampala Police Station 20,School,0.303389,32.620321,Kampala,Uganda,Operational,107
+FAC0022,Addis Ababa Hospital 49,Park,9.007186,38.720598,Addis Ababa,Ethiopia,Under Maintenance,989
+FAC0023,Gaborone School 17,Park,-24.590965,25.915461,Gaborone,Botswana,Operational,971
+FAC0024,Gaborone School 46,Police Station,-24.638309,25.940316,Gaborone,Botswana,Under Maintenance,468
+FAC0025,Gaborone Fire Station 8,School,-24.655738,25.906956,Gaborone,Botswana,Operational,622
+FAC0026,Kigali Hospital 5,Hospital,-1.971178,30.102427,Kigali,Rwanda,Under Maintenance,92
+FAC0027,Gaborone School 18,Fire Station,-24.656784,25.886378,Gaborone,Botswana,Under Maintenance,268
+FAC0028,Addis Ababa Fire Station 13,Hospital,8.940296,38.750864,Addis Ababa,Ethiopia,Under Maintenance,440
+FAC0029,Addis Ababa Hospital 44,Hospital,8.936664,38.78058,Addis Ababa,Ethiopia,Operational,274
+FAC0030,Kigali School 35,Fire Station,-1.980054,30.030234,Kigali,Rwanda,Under Maintenance,275
+FAC0031,Kampala Fire Station 36,Hospital,0.302655,32.632448,Kampala,Uganda,Operational,115
+FAC0032,Kigali School 27,Fire Station,-1.945936,30.09835,Kigali,Rwanda,Operational,188
+FAC0033,Lagos Hospital 25,Police Station,6.567031,3.407719,Lagos,Nigeria,Under Maintenance,453
+FAC0034,Gaborone Fire Station 10,School,-24.648537,25.970018,Gaborone,Botswana,Operational,785
+FAC0035,Accra Hospital 4,Park,5.601396,-0.145025,Accra,Ghana,Operational,78
+FAC0036,Gaborone Hospital 12,Hospital,-24.618704,25.940668,Gaborone,Botswana,Operational,433
+FAC0037,Kampala Park 16,Park,0.357048,32.594458,Kampala,Uganda,Under Maintenance,693
+FAC0038,Harare Park 34,Police Station,-17.781695,31.003936,Harare,Zimbabwe,Under Maintenance,264
+FAC0039,Lusaka Fire Station 9,Police Station,-15.391804,28.365719,Lusaka,Zambia,Operational,29
+FAC0040,Addis Ababa Park 37,Hospital,8.937929,38.729074,Addis Ababa,Ethiopia,Under Maintenance,155
+FAC0041,Accra Hospital 16,Police Station,5.582216,-0.193146,Accra,Ghana,Under Maintenance,646
+FAC0042,Gaborone Hospital 43,Park,-24.64827,25.939486,Gaborone,Botswana,Operational,290
+FAC0043,Kampala Hospital 48,Park,0.313141,32.560696,Kampala,Uganda,Operational,754
+FAC0044,Accra School 44,Police Station,5.604258,-0.211852,Accra,Ghana,Operational,114
+FAC0045,Lagos Police Station 3,Hospital,6.507735,3.342288,Lagos,Nigeria,Under Maintenance,185
+FAC0046,Addis Ababa Park 46,Fire Station,8.986694,38.718946,Addis Ababa,Ethiopia,Operational,578
+FAC0047,Nairobi Police Station 38,Park,-1.32158,36.779968,Nairobi,Kenya,Under Maintenance,393
+FAC0048,Nairobi Police Station 14,School,-1.269696,36.802591,Nairobi,Kenya,Under Maintenance,655
+FAC0049,Dar es Salaam School 11,School,-6.754212,39.160807,Dar es Salaam,Tanzania,Under Maintenance,821
+FAC0050,Lagos School 18,School,6.553116,3.340016,Lagos,Nigeria,Operational,899
+FAC0051,Addis Ababa School 13,Fire Station,8.965569,38.789813,Addis Ababa,Ethiopia,Operational,248
+FAC0052,Nairobi School 26,Police Station,-1.308529,36.774165,Nairobi,Kenya,Under Maintenance,379
+FAC0053,Gaborone Fire Station 44,Park,-24.645093,25.875907,Gaborone,Botswana,Under Maintenance,202
+FAC0054,Harare Police Station 3,Hospital,-17.815509,31.018079,Harare,Zimbabwe,Under Maintenance,466
+FAC0055,Harare Park 8,Fire Station,-17.785216,31.002518,Harare,Zimbabwe,Operational,745
+FAC0056,Lagos Hospital 34,Park,6.543065,3.423232,Lagos,Nigeria,Operational,392
+FAC0057,Lagos Hospital 43,Police Station,6.536695,3.395545,Lagos,Nigeria,Operational,757
+FAC0058,Lusaka Park 20,Fire Station,-15.404908,28.342538,Lusaka,Zambia,Operational,216
+FAC0059,Lagos Fire Station 44,School,6.53593,3.359301,Lagos,Nigeria,Operational,331
+FAC0060,Lusaka School 28,Park,-15.37686,28.305042,Lusaka,Zambia,Under Maintenance,472
+FAC0061,Kigali Park 31,School,-1.928187,30.040264,Kigali,Rwanda,Under Maintenance,115
+FAC0062,Kigali Police Station 15,School,-1.979337,30.016506,Kigali,Rwanda,Under Maintenance,645
+FAC0063,Kampala Fire Station 27,Park,0.31704,32.602155,Kampala,Uganda,Under Maintenance,429
+FAC0064,Kigali School 42,Hospital,-1.904806,30.097929,Kigali,Rwanda,Operational,817
+FAC0065,Lagos School 12,Park,6.520834,3.384947,Lagos,Nigeria,Operational,487
+FAC0066,Dar es Salaam Fire Station 43,Park,-6.743565,39.217873,Dar es Salaam,Tanzania,Under Maintenance,647
+FAC0067,Gaborone Fire Station 36,Fire Station,-24.588487,25.947513,Gaborone,Botswana,Under Maintenance,480
+FAC0068,Lusaka School 41,Police Station,-15.360945,28.324947,Lusaka,Zambia,Operational,301
+FAC0069,Addis Ababa Hospital 46,Police Station,8.954052,38.741344,Addis Ababa,Ethiopia,Operational,161
+FAC0070,Dar es Salaam School 25,School,-6.771712,39.164751,Dar es Salaam,Tanzania,Under Maintenance,358
+FAC0071,Gaborone Fire Station 27,Hospital,-24.657525,25.915161,Gaborone,Botswana,Operational,897
+FAC0072,Harare Fire Station 31,Hospital,-17.780892,31.013371,Harare,Zimbabwe,Under Maintenance,893
+FAC0073,Lagos Park 48,Park,6.554366,3.418987,Lagos,Nigeria,Under Maintenance,244
+FAC0074,Lusaka Fire Station 32,Hospital,-15.39864,28.339704,Lusaka,Zambia,Under Maintenance,761
+FAC0075,Dar es Salaam Fire Station 9,Park,-6.788942,39.249021,Dar es Salaam,Tanzania,Operational,105
+FAC0076,Lagos School 30,School,6.479407,3.367116,Lagos,Nigeria,Operational,485
+FAC0077,Accra Police Station 49,Fire Station,5.581543,-0.141844,Accra,Ghana,Under Maintenance,278
+FAC0078,Kampala Fire Station 2,Park,0.302805,32.627712,Kampala,Uganda,Operational,685
+FAC0079,Kampala Hospital 49,Hospital,0.392557,32.552456,Kampala,Uganda,Operational,656
+FAC0080,Dar es Salaam School 9,Fire Station,-6.775408,39.214725,Dar es Salaam,Tanzania,Operational,496
+FAC0081,Lusaka Police Station 11,Park,-15.376801,28.34761,Lusaka,Zambia,Operational,816
+FAC0082,Dar es Salaam Police Station 7,Park,-6.839786,39.189524,Dar es Salaam,Tanzania,Under Maintenance,426
+FAC0083,Kigali Hospital 38,School,-1.983882,30.089133,Kigali,Rwanda,Operational,835
+FAC0084,Harare Hospital 23,Park,-17.832328,31.020567,Harare,Zimbabwe,Under Maintenance,32
+FAC0085,Lagos Fire Station 7,Fire Station,6.570458,3.392765,Lagos,Nigeria,Under Maintenance,744
+FAC0086,Dar es Salaam Fire Station 12,Park,-6.745807,39.185336,Dar es Salaam,Tanzania,Under Maintenance,496
+FAC0087,Lagos Park 18,Police Station,6.55955,3.412279,Lagos,Nigeria,Operational,305
+FAC0088,Addis Ababa School 49,Fire Station,8.987588,38.774578,Addis Ababa,Ethiopia,Under Maintenance,49
+FAC0089,Addis Ababa Police Station 12,Fire Station,8.951815,38.787542,Addis Ababa,Ethiopia,Under Maintenance,306
+FAC0090,Harare Police Station 36,Hospital,-17.823503,31.002616,Harare,Zimbabwe,Operational,757
+FAC0091,Lagos Fire Station 36,School,6.54344,3.393796,Lagos,Nigeria,Under Maintenance,478
+FAC0092,Nairobi Hospital 19,School,-1.295949,36.791554,Nairobi,Kenya,Under Maintenance,504
+FAC0093,Gaborone Park 23,Fire Station,-24.578545,25.928186,Gaborone,Botswana,Under Maintenance,739
+FAC0094,Addis Ababa Police Station 20,Police Station,8.953657,38.779887,Addis Ababa,Ethiopia,Under Maintenance,142
+FAC0095,Gaborone School 13,School,-24.604348,25.900797,Gaborone,Botswana,Under Maintenance,122
+FAC0096,Kigali Police Station 15,Police Station,-1.976128,30.0133,Kigali,Rwanda,Operational,300
+FAC0097,Nairobi Hospital 36,Police Station,-1.266647,36.779851,Nairobi,Kenya,Under Maintenance,125
+FAC0098,Nairobi Park 19,Fire Station,-1.288518,36.801294,Nairobi,Kenya,Operational,278
+FAC0099,Addis Ababa Hospital 5,Fire Station,8.979778,38.765461,Addis Ababa,Ethiopia,Operational,175
+FAC0100,Dar es Salaam Park 20,Hospital,-6.742962,39.170173,Dar es Salaam,Tanzania,Under Maintenance,640
+FAC0101,Harare Park 15,Park,-17.837128,31.07436,Harare,Zimbabwe,Under Maintenance,900
+FAC0102,Harare Fire Station 20,Park,-17.813063,31.044473,Harare,Zimbabwe,Operational,990
+FAC0103,Kigali School 17,Hospital,-1.978366,30.029266,Kigali,Rwanda,Operational,180
+FAC0104,Nairobi Fire Station 29,Park,-1.289398,36.770487,Nairobi,Kenya,Under Maintenance,743
+FAC0105,Lusaka Fire Station 5,School,-15.345135,28.3516,Lusaka,Zambia,Operational,455
+FAC0106,Kampala Park 15,School,0.388437,32.615183,Kampala,Uganda,Operational,81
+FAC0107,Dar es Salaam Police Station 39,Park,-6.750235,39.202243,Dar es Salaam,Tanzania,Under Maintenance,725
+FAC0108,Lusaka Fire Station 18,Park,-15.383528,28.316593,Lusaka,Zambia,Operational,930
+FAC0109,Lagos Police Station 39,Police Station,6.476965,3.352098,Lagos,Nigeria,Operational,803
+FAC0110,Lusaka Park 3,School,-15.390476,28.337968,Lusaka,Zambia,Under Maintenance,205
+FAC0111,Harare Fire Station 41,Fire Station,-17.77826,31.030511,Harare,Zimbabwe,Under Maintenance,361
+FAC0112,Accra Hospital 11,Police Station,5.594882,-0.187417,Accra,Ghana,Under Maintenance,853
+FAC0113,Gaborone Hospital 30,Hospital,-24.646756,25.905474,Gaborone,Botswana,Under Maintenance,905
+FAC0114,Gaborone Hospital 43,Park,-24.63201,25.878567,Gaborone,Botswana,Under Maintenance,657
+FAC0115,Addis Ababa Fire Station 49,Hospital,8.950959,38.762681,Addis Ababa,Ethiopia,Under Maintenance,468
+FAC0116,Addis Ababa Hospital 2,Park,9.010534,38.778737,Addis Ababa,Ethiopia,Under Maintenance,584
+FAC0117,Nairobi Park 27,Hospital,-1.313919,36.851364,Nairobi,Kenya,Operational,492
+FAC0118,Kampala School 32,Police Station,0.348483,32.559862,Kampala,Uganda,Under Maintenance,503
+FAC0119,Kigali Fire Station 36,School,-1.955713,30.104072,Kigali,Rwanda,Operational,904
+FAC0120,Kampala Police Station 50,Fire Station,0.331584,32.611292,Kampala,Uganda,Under Maintenance,860
+FAC0121,Nairobi Police Station 47,Police Station,-1.252641,36.825215,Nairobi,Kenya,Under Maintenance,906
+FAC0122,Dar es Salaam Fire Station 35,Fire Station,-6.807842,39.21352,Dar es Salaam,Tanzania,Under Maintenance,486
+FAC0123,Accra School 45,School,5.610897,-0.213608,Accra,Ghana,Under Maintenance,64
+FAC0124,Accra Fire Station 46,Fire Station,5.592325,-0.170595,Accra,Ghana,Operational,527
+FAC0125,Nairobi School 33,Park,-1.30319,36.777259,Nairobi,Kenya,Under Maintenance,122
+FAC0126,Gaborone Fire Station 1,School,-24.63721,25.938625,Gaborone,Botswana,Operational,96
+FAC0127,Addis Ababa Police Station 22,Park,8.999873,38.772743,Addis Ababa,Ethiopia,Under Maintenance,892
+FAC0128,Gaborone Fire Station 21,Fire Station,-24.59097,25.876737,Gaborone,Botswana,Operational,260
+FAC0129,Lusaka School 48,Hospital,-15.394129,28.282661,Lusaka,Zambia,Operational,474
+FAC0130,Dar es Salaam Police Station 2,Hospital,-6.809917,39.16394,Dar es Salaam,Tanzania,Under Maintenance,403
+FAC0131,Lagos School 16,Park,6.515584,3.397386,Lagos,Nigeria,Operational,194
+FAC0132,Dar es Salaam Hospital 40,Fire Station,-6.780383,39.182411,Dar es Salaam,Tanzania,Operational,257
+FAC0133,Addis Ababa Police Station 30,Police Station,8.997287,38.79765,Addis Ababa,Ethiopia,Under Maintenance,942
+FAC0134,Lusaka Park 11,Hospital,-15.393353,28.307374,Lusaka,Zambia,Under Maintenance,674
+FAC0135,Lagos Police Station 30,Police Station,6.494301,3.367675,Lagos,Nigeria,Under Maintenance,129
+FAC0136,Kigali Fire Station 37,Police Station,-1.936591,30.111154,Kigali,Rwanda,Under Maintenance,42
+FAC0137,Lagos Police Station 1,Park,6.560886,3.407037,Lagos,Nigeria,Operational,952
+FAC0138,Harare Fire Station 19,School,-17.81446,31.018742,Harare,Zimbabwe,Operational,655
+FAC0139,Lusaka School 41,Hospital,-15.347186,28.337451,Lusaka,Zambia,Under Maintenance,827
+FAC0140,Addis Ababa Hospital 38,Police Station,9.003839,38.716772,Addis Ababa,Ethiopia,Under Maintenance,354
+FAC0141,Lagos School 13,School,6.55303,3.416852,Lagos,Nigeria,Under Maintenance,563
+FAC0142,Gaborone Police Station 11,Police Station,-24.586803,25.967566,Gaborone,Botswana,Under Maintenance,784
+FAC0143,Accra Hospital 30,Hospital,5.567793,-0.140314,Accra,Ghana,Under Maintenance,886
+FAC0144,Gaborone Police Station 6,Fire Station,-24.676816,25.926804,Gaborone,Botswana,Under Maintenance,397
+FAC0145,Lusaka Park 25,Police Station,-15.426691,28.296199,Lusaka,Zambia,Operational,654
+FAC0146,Gaborone Police Station 40,School,-24.613443,25.936687,Gaborone,Botswana,Under Maintenance,951
+FAC0147,Lusaka Fire Station 8,School,-15.432991,28.276538,Lusaka,Zambia,Under Maintenance,138
+FAC0148,Kampala School 35,School,0.336461,32.569621,Kampala,Uganda,Under Maintenance,621
+FAC0149,Dar es Salaam Fire Station 42,Hospital,-6.758985,39.219893,Dar es Salaam,Tanzania,Under Maintenance,53
+FAC0150,Accra School 29,Fire Station,5.648773,-0.151419,Accra,Ghana,Operational,722
+FAC0151,Accra Park 42,Police Station,5.559772,-0.209376,Accra,Ghana,Operational,991
+FAC0152,Addis Ababa Hospital 43,School,8.994773,38.767474,Addis Ababa,Ethiopia,Operational,71
+FAC0153,Accra School 9,Park,5.574238,-0.153982,Accra,Ghana,Operational,620
+FAC0154,Kigali School 22,School,-1.915208,30.071483,Kigali,Rwanda,Under Maintenance,899
+FAC0155,Dar es Salaam School 35,Police Station,-6.762503,39.169321,Dar es Salaam,Tanzania,Operational,154
+FAC0156,Nairobi Police Station 16,Park,-1.304012,36.784648,Nairobi,Kenya,Operational,149
+FAC0157,Lagos Park 8,Hospital,6.522004,3.407008,Lagos,Nigeria,Operational,482
+FAC0158,Gaborone School 40,Hospital,-24.605484,25.964022,Gaborone,Botswana,Under Maintenance,489
+FAC0159,Nairobi Hospital 31,Fire Station,-1.293762,36.778019,Nairobi,Kenya,Under Maintenance,95
+FAC0160,Kampala Police Station 39,School,0.304164,32.560022,Kampala,Uganda,Under Maintenance,410
+FAC0161,Harare Park 19,Fire Station,-17.824611,31.02653,Harare,Zimbabwe,Operational,893
+FAC0162,Gaborone School 28,Fire Station,-24.589399,25.914528,Gaborone,Botswana,Under Maintenance,428
+FAC0163,Lagos Hospital 21,Fire Station,6.505631,3.354695,Lagos,Nigeria,Operational,723
+FAC0164,Addis Ababa Hospital 6,Hospital,8.939926,38.717415,Addis Ababa,Ethiopia,Under Maintenance,851
+FAC0165,Dar es Salaam Park 4,Park,-6.746692,39.214496,Dar es Salaam,Tanzania,Operational,440
+FAC0166,Accra Fire Station 47,Hospital,5.650557,-0.176923,Accra,Ghana,Under Maintenance,126
+FAC0167,Harare Park 14,School,-17.809492,31.005934,Harare,Zimbabwe,Operational,378
+FAC0168,Gaborone Police Station 8,Police Station,-24.620798,25.953869,Gaborone,Botswana,Operational,643
+FAC0169,Lusaka Hospital 12,Police Station,-15.367256,28.303715,Lusaka,Zambia,Under Maintenance,379
+FAC0170,Nairobi School 10,Park,-1.270655,36.774182,Nairobi,Kenya,Operational,113
+FAC0171,Gaborone School 25,Fire Station,-24.632843,25.888888,Gaborone,Botswana,Under Maintenance,758
+FAC0172,Accra Park 39,Hospital,5.642051,-0.221406,Accra,Ghana,Operational,710
+FAC0173,Kampala Police Station 29,Fire Station,0.346162,32.576724,Kampala,Uganda,Under Maintenance,240
+FAC0174,Gaborone Hospital 23,Fire Station,-24.667119,25.940969,Gaborone,Botswana,Under Maintenance,559
+FAC0175,Lusaka Hospital 15,Fire Station,-15.339081,28.278295,Lusaka,Zambia,Operational,328
+FAC0176,Kigali School 49,Police Station,-1.965127,30.023883,Kigali,Rwanda,Under Maintenance,784
+FAC0177,Lagos School 9,Fire Station,6.527637,3.352217,Lagos,Nigeria,Under Maintenance,93
+FAC0178,Lagos Hospital 28,Hospital,6.520354,3.336992,Lagos,Nigeria,Under Maintenance,609
+FAC0179,Lagos Park 26,Fire Station,6.503331,3.369709,Lagos,Nigeria,Under Maintenance,195
+FAC0180,Harare Fire Station 45,Police Station,-17.866353,31.067958,Harare,Zimbabwe,Operational,466
+FAC0181,Harare Fire Station 34,Hospital,-17.835589,31.014537,Harare,Zimbabwe,Under Maintenance,246
+FAC0182,Accra School 5,Park,5.617039,-0.183904,Accra,Ghana,Operational,947
+FAC0183,Accra Police Station 47,School,5.577344,-0.22232,Accra,Ghana,Operational,197
+FAC0184,Harare School 49,Hospital,-17.857451,31.060795,Harare,Zimbabwe,Under Maintenance,495
+FAC0185,Harare Park 29,Park,-17.810867,31.082163,Harare,Zimbabwe,Under Maintenance,904
+FAC0186,Accra School 29,Hospital,5.600609,-0.173825,Accra,Ghana,Under Maintenance,625
+FAC0187,Nairobi Police Station 33,Hospital,-1.305348,36.812414,Nairobi,Kenya,Operational,397
+FAC0188,Lusaka Hospital 42,Hospital,-15.376025,28.323524,Lusaka,Zambia,Under Maintenance,614
+FAC0189,Gaborone Hospital 29,Park,-24.613024,25.9053,Gaborone,Botswana,Under Maintenance,533
+FAC0190,Dar es Salaam Hospital 29,Hospital,-6.761257,39.242066,Dar es Salaam,Tanzania,Operational,536
+FAC0191,Dar es Salaam Hospital 16,Fire Station,-6.743255,39.210735,Dar es Salaam,Tanzania,Operational,392
+FAC0192,Accra Police Station 25,Fire Station,5.631163,-0.169074,Accra,Ghana,Operational,828
+FAC0193,Accra Hospital 22,Hospital,5.609513,-0.198308,Accra,Ghana,Under Maintenance,761
+FAC0194,Harare School 22,Hospital,-17.816892,30.997653,Harare,Zimbabwe,Under Maintenance,337
+FAC0195,Lagos School 39,Hospital,6.505337,3.366874,Lagos,Nigeria,Under Maintenance,852
+FAC0196,Dar es Salaam Park 6,Fire Station,-6.791505,39.160151,Dar es Salaam,Tanzania,Under Maintenance,204
+FAC0197,Kigali Police Station 50,Fire Station,-1.974871,30.111883,Kigali,Rwanda,Operational,99
+FAC0198,Lusaka Hospital 33,Park,-15.354014,28.361185,Lusaka,Zambia,Operational,697
+FAC0199,Accra Park 9,Park,5.591389,-0.220739,Accra,Ghana,Operational,758
+FAC0200,Addis Ababa Hospital 27,Police Station,8.998239,38.731512,Addis Ababa,Ethiopia,Under Maintenance,645
+FAC0201,Lusaka Fire Station 15,Park,-15.413609,28.369377,Lusaka,Zambia,Under Maintenance,945
+FAC0202,Kigali Police Station 44,Park,-1.895628,30.058053,Kigali,Rwanda,Under Maintenance,816
+FAC0203,Lagos Park 34,Fire Station,6.571006,3.410895,Lagos,Nigeria,Operational,913
+FAC0204,Lusaka Hospital 42,Fire Station,-15.350114,28.328271,Lusaka,Zambia,Operational,748
+FAC0205,Gaborone Hospital 19,Hospital,-24.601896,25.900426,Gaborone,Botswana,Operational,870
+FAC0206,Lagos Hospital 15,Fire Station,6.562842,3.422253,Lagos,Nigeria,Under Maintenance,74
+FAC0207,Lagos Park 24,School,6.512996,3.337367,Lagos,Nigeria,Operational,48
+FAC0208,Accra Hospital 46,Police Station,5.632855,-0.223204,Accra,Ghana,Under Maintenance,959
+FAC0209,Addis Ababa School 49,Fire Station,8.975463,38.708284,Addis Ababa,Ethiopia,Operational,39
+FAC0210,Lusaka School 10,Park,-15.343503,28.333705,Lusaka,Zambia,Under Maintenance,133
+FAC0211,Lusaka School 20,Hospital,-15.432751,28.3148,Lusaka,Zambia,Under Maintenance,84
+FAC0212,Kampala Fire Station 39,Park,0.29924,32.584058,Kampala,Uganda,Operational,755
+FAC0213,Dar es Salaam Police Station 28,Hospital,-6.780873,39.182384,Dar es Salaam,Tanzania,Under Maintenance,211
+FAC0214,Kampala Park 24,Hospital,0.392936,32.586928,Kampala,Uganda,Operational,419
+FAC0215,Addis Ababa Hospital 41,Fire Station,9.028707,38.733124,Addis Ababa,Ethiopia,Operational,385
+FAC0216,Kampala Police Station 16,Hospital,0.374746,32.606039,Kampala,Uganda,Under Maintenance,156
+FAC0217,Nairobi Police Station 35,Police Station,-1.255038,36.784732,Nairobi,Kenya,Under Maintenance,732
+FAC0218,Addis Ababa School 9,Hospital,9.002208,38.80212,Addis Ababa,Ethiopia,Operational,320
+FAC0219,Kigali Hospital 13,Hospital,-1.962512,30.042893,Kigali,Rwanda,Under Maintenance,854
+FAC0220,Gaborone Fire Station 17,Hospital,-24.602879,25.892257,Gaborone,Botswana,Under Maintenance,902
+FAC0221,Nairobi Police Station 18,Hospital,-1.256455,36.810918,Nairobi,Kenya,Under Maintenance,781
+FAC0222,Addis Ababa Fire Station 22,School,8.980223,38.757511,Addis Ababa,Ethiopia,Under Maintenance,840
+FAC0223,Kampala Fire Station 6,Fire Station,0.357841,32.614754,Kampala,Uganda,Under Maintenance,348
+FAC0224,Kampala Hospital 21,Police Station,0.328246,32.592782,Kampala,Uganda,Under Maintenance,190
+FAC0225,Addis Ababa Police Station 29,Hospital,9.003284,38.79892,Addis Ababa,Ethiopia,Under Maintenance,301
+FAC0226,Nairobi Hospital 43,Fire Station,-1.300058,36.847333,Nairobi,Kenya,Operational,995
+FAC0227,Nairobi School 39,Fire Station,-1.332909,36.773946,Nairobi,Kenya,Under Maintenance,390
+FAC0228,Lagos Park 3,Park,6.489723,3.374198,Lagos,Nigeria,Under Maintenance,400
+FAC0229,Addis Ababa Hospital 37,School,8.983549,38.747562,Addis Ababa,Ethiopia,Under Maintenance,275
+FAC0230,Kampala Hospital 48,School,0.3475,32.571219,Kampala,Uganda,Operational,288
+FAC0231,Lusaka Fire Station 14,Park,-15.408968,28.364465,Lusaka,Zambia,Under Maintenance,224
+FAC0232,Kampala School 5,Fire Station,0.314862,32.603857,Kampala,Uganda,Operational,849
+FAC0233,Accra Police Station 46,Hospital,5.608717,-0.207928,Accra,Ghana,Under Maintenance,891
+FAC0234,Dar es Salaam School 24,Park,-6.81993,39.256841,Dar es Salaam,Tanzania,Operational,262
+FAC0235,Addis Ababa Hospital 24,Park,8.987831,38.7545,Addis Ababa,Ethiopia,Operational,646
+FAC0236,Kampala Hospital 20,Fire Station,0.397556,32.604407,Kampala,Uganda,Under Maintenance,807
+FAC0237,Lagos Park 5,School,6.571617,3.39344,Lagos,Nigeria,Under Maintenance,497
+FAC0238,Gaborone Police Station 9,Park,-24.614229,25.891343,Gaborone,Botswana,Operational,463
+FAC0239,Gaborone Hospital 8,Park,-24.662906,25.889613,Gaborone,Botswana,Under Maintenance,977
+FAC0240,Kigali Police Station 34,Police Station,-1.909479,30.036946,Kigali,Rwanda,Under Maintenance,148
+FAC0241,Lusaka Park 35,Hospital,-15.387269,28.289681,Lusaka,Zambia,Operational,195
+FAC0242,Harare Park 22,Park,-17.871047,31.069888,Harare,Zimbabwe,Operational,66
+FAC0243,Harare Police Station 42,School,-17.79847,31.025169,Harare,Zimbabwe,Operational,529
+FAC0244,Gaborone Police Station 42,Police Station,-24.629914,25.953616,Gaborone,Botswana,Under Maintenance,324
+FAC0245,Addis Ababa Hospital 45,Hospital,8.946411,38.749321,Addis Ababa,Ethiopia,Under Maintenance,228
+FAC0246,Accra Park 10,Police Station,5.639866,-0.205032,Accra,Ghana,Under Maintenance,428
+FAC0247,Dar es Salaam Police Station 33,Park,-6.831736,39.182502,Dar es Salaam,Tanzania,Operational,293
+FAC0248,Addis Ababa School 10,Hospital,8.935664,38.802297,Addis Ababa,Ethiopia,Under Maintenance,274
+FAC0249,Dar es Salaam Police Station 37,Police Station,-6.823371,39.174262,Dar es Salaam,Tanzania,Under Maintenance,530
+FAC0250,Lusaka Fire Station 2,Hospital,-15.343003,28.323361,Lusaka,Zambia,Operational,240
+FAC0251,Harare Police Station 4,Hospital,-17.84703,31.043262,Harare,Zimbabwe,Under Maintenance,312
+FAC0252,Gaborone Hospital 7,Fire Station,-24.664815,25.899594,Gaborone,Botswana,Under Maintenance,802
+FAC0253,Lagos Police Station 3,Fire Station,6.479495,3.385388,Lagos,Nigeria,Under Maintenance,586
+FAC0254,Lusaka Hospital 25,Park,-15.392491,28.327803,Lusaka,Zambia,Operational,151
+FAC0255,Kampala Fire Station 24,Police Station,0.353379,32.569081,Kampala,Uganda,Operational,223
+FAC0256,Harare Park 26,Park,-17.871141,30.987401,Harare,Zimbabwe,Under Maintenance,843
+FAC0257,Addis Ababa Park 30,School,8.991229,38.75931,Addis Ababa,Ethiopia,Under Maintenance,973
+FAC0258,Harare Police Station 11,Fire Station,-17.776104,31.057442,Harare,Zimbabwe,Under Maintenance,627
+FAC0259,Accra Park 33,Park,5.602702,-0.180672,Accra,Ghana,Under Maintenance,855
+FAC0260,Nairobi Police Station 22,Hospital,-1.238399,36.825593,Nairobi,Kenya,Operational,631
+FAC0261,Addis Ababa Police Station 42,Park,8.988366,38.779899,Addis Ababa,Ethiopia,Under Maintenance,194
+FAC0262,Gaborone Park 50,Fire Station,-24.66343,25.94122,Gaborone,Botswana,Operational,606
+FAC0263,Kampala School 2,Fire Station,0.328965,32.547663,Kampala,Uganda,Operational,440
+FAC0264,Gaborone Park 31,Hospital,-24.60763,25.925015,Gaborone,Botswana,Under Maintenance,698
+FAC0265,Addis Ababa Park 25,Police Station,9.026272,38.753725,Addis Ababa,Ethiopia,Under Maintenance,579
+FAC0266,Accra Police Station 40,Fire Station,5.572943,-0.212312,Accra,Ghana,Under Maintenance,250
+FAC0267,Lusaka Police Station 46,School,-15.368502,28.321717,Lusaka,Zambia,Under Maintenance,377
+FAC0268,Gaborone Police Station 19,Hospital,-24.62086,25.927466,Gaborone,Botswana,Under Maintenance,858
+FAC0269,Accra School 19,Hospital,5.58248,-0.16555,Accra,Ghana,Under Maintenance,966
+FAC0270,Addis Ababa Police Station 48,Fire Station,8.952002,38.790554,Addis Ababa,Ethiopia,Under Maintenance,975
+FAC0271,Gaborone Police Station 9,Hospital,-24.61664,25.93183,Gaborone,Botswana,Operational,71
+FAC0272,Gaborone School 41,School,-24.672959,25.914477,Gaborone,Botswana,Under Maintenance,122
+FAC0273,Dar es Salaam Hospital 36,School,-6.801663,39.251831,Dar es Salaam,Tanzania,Under Maintenance,508
+FAC0274,Kigali Police Station 21,Police Station,-1.929482,30.102679,Kigali,Rwanda,Operational,687
+FAC0275,Harare School 35,Hospital,-17.783843,31.001016,Harare,Zimbabwe,Operational,976
+FAC0276,Nairobi Fire Station 32,School,-1.242728,36.863436,Nairobi,Kenya,Under Maintenance,917
+FAC0277,Nairobi Hospital 20,Park,-1.276111,36.860068,Nairobi,Kenya,Under Maintenance,311
+FAC0278,Addis Ababa Park 34,Fire Station,9.019529,38.721179,Addis Ababa,Ethiopia,Under Maintenance,299
+FAC0279,Kigali Hospital 22,School,-1.92096,30.076714,Kigali,Rwanda,Operational,34
+FAC0280,Accra Police Station 37,School,5.571266,-0.151349,Accra,Ghana,Under Maintenance,866
+FAC0281,Lagos Park 21,Hospital,6.514462,3.338745,Lagos,Nigeria,Operational,508
+FAC0282,Accra School 1,Police Station,5.592074,-0.19229,Accra,Ghana,Under Maintenance,996
+FAC0283,Accra Police Station 38,Park,5.554861,-0.171596,Accra,Ghana,Operational,83
+FAC0284,Kampala Fire Station 20,School,0.338138,32.582772,Kampala,Uganda,Under Maintenance,726
+FAC0285,Kampala Police Station 24,Park,0.319681,32.628256,Kampala,Uganda,Under Maintenance,176
+FAC0286,Addis Ababa Park 24,Fire Station,9.000797,38.799039,Addis Ababa,Ethiopia,Operational,800
+FAC0287,Kigali Park 6,Park,-1.949397,30.082262,Kigali,Rwanda,Operational,959
+FAC0288,Harare Hospital 4,Park,-17.784877,31.003726,Harare,Zimbabwe,Operational,188
+FAC0289,Accra Park 29,Hospital,5.621747,-0.165272,Accra,Ghana,Under Maintenance,113
+FAC0290,Gaborone Fire Station 4,Fire Station,-24.665014,25.914689,Gaborone,Botswana,Operational,592
+FAC0291,Addis Ababa Police Station 47,Hospital,8.970198,38.789404,Addis Ababa,Ethiopia,Operational,612
+FAC0292,Kampala Hospital 28,Police Station,0.367634,32.586636,Kampala,Uganda,Operational,977
+FAC0293,Kampala Fire Station 3,Police Station,0.338483,32.609417,Kampala,Uganda,Under Maintenance,403
+FAC0294,Lagos Fire Station 25,Fire Station,6.482404,3.42562,Lagos,Nigeria,Operational,689
+FAC0295,Accra Hospital 12,Park,5.593023,-0.224229,Accra,Ghana,Operational,874
+FAC0296,Nairobi Hospital 20,Fire Station,-1.269039,36.821668,Nairobi,Kenya,Under Maintenance,863
+FAC0297,Kigali School 30,Police Station,-1.97856,30.030733,Kigali,Rwanda,Operational,52
+FAC0298,Lagos Park 50,Hospital,6.498446,3.335935,Lagos,Nigeria,Operational,477
+FAC0299,Harare Hospital 16,Hospital,-17.834939,31.006944,Harare,Zimbabwe,Operational,792
+FAC0300,Nairobi School 33,Police Station,-1.312973,36.858863,Nairobi,Kenya,Under Maintenance,611
+FAC0301,Harare Police Station 16,Police Station,-17.78754,31.08208,Harare,Zimbabwe,Operational,443
+FAC0302,Lusaka Police Station 4,Park,-15.342674,28.360788,Lusaka,Zambia,Operational,661
+FAC0303,Lagos Park 32,Hospital,6.571608,3.423365,Lagos,Nigeria,Under Maintenance,824
+FAC0304,Gaborone Police Station 45,Fire Station,-24.637382,25.903136,Gaborone,Botswana,Operational,792
+FAC0305,Gaborone Fire Station 16,School,-24.648134,25.943905,Gaborone,Botswana,Under Maintenance,956
+FAC0306,Nairobi Park 27,Fire Station,-1.28066,36.780632,Nairobi,Kenya,Operational,281
+FAC0307,Kigali Police Station 42,Hospital,-1.901849,30.096598,Kigali,Rwanda,Operational,568
+FAC0308,Kigali Hospital 18,Fire Station,-1.926705,30.072177,Kigali,Rwanda,Operational,212
+FAC0309,Harare Park 14,Fire Station,-17.854277,31.074213,Harare,Zimbabwe,Under Maintenance,999
+FAC0310,Nairobi School 13,Hospital,-1.261701,36.842656,Nairobi,Kenya,Operational,732
+FAC0311,Harare School 26,School,-17.819958,31.061061,Harare,Zimbabwe,Under Maintenance,497
+FAC0312,Gaborone Police Station 20,Police Station,-24.642244,25.961428,Gaborone,Botswana,Under Maintenance,120
+FAC0313,Addis Ababa Police Station 14,Police Station,8.961895,38.712331,Addis Ababa,Ethiopia,Operational,779
+FAC0314,Dar es Salaam Hospital 17,Park,-6.748878,39.216242,Dar es Salaam,Tanzania,Under Maintenance,322
+FAC0315,Dar es Salaam School 22,School,-6.80437,39.241664,Dar es Salaam,Tanzania,Under Maintenance,583
+FAC0316,Accra Police Station 49,Fire Station,5.650368,-0.172795,Accra,Ghana,Under Maintenance,491
+FAC0317,Dar es Salaam Police Station 11,School,-6.770323,39.20716,Dar es Salaam,Tanzania,Operational,556
+FAC0318,Nairobi Hospital 43,Hospital,-1.259955,36.808462,Nairobi,Kenya,Operational,89
+FAC0319,Dar es Salaam Hospital 14,Park,-6.796753,39.164373,Dar es Salaam,Tanzania,Under Maintenance,695
+FAC0320,Addis Ababa Hospital 1,Park,8.985767,38.708944,Addis Ababa,Ethiopia,Under Maintenance,568
+FAC0321,Lusaka Hospital 33,Fire Station,-15.356909,28.363794,Lusaka,Zambia,Operational,960
+FAC0322,Kampala Park 10,School,0.316789,32.585166,Kampala,Uganda,Under Maintenance,293
+FAC0323,Lagos Hospital 24,Fire Station,6.520279,3.353527,Lagos,Nigeria,Operational,327
+FAC0324,Kampala Hospital 6,Fire Station,0.335522,32.58779,Kampala,Uganda,Operational,672
+FAC0325,Nairobi School 6,Fire Station,-1.251856,36.831714,Nairobi,Kenya,Under Maintenance,599
+FAC0326,Kampala Park 3,School,0.318738,32.619332,Kampala,Uganda,Under Maintenance,297
+FAC0327,Nairobi Hospital 44,Police Station,-1.246458,36.823574,Nairobi,Kenya,Operational,203
+FAC0328,Accra Hospital 14,Park,5.568136,-0.154895,Accra,Ghana,Under Maintenance,971
+FAC0329,Kampala Police Station 11,Park,0.321643,32.615985,Kampala,Uganda,Under Maintenance,713
+FAC0330,Gaborone Police Station 25,School,-24.599158,25.942078,Gaborone,Botswana,Operational,532
+FAC0331,Accra Hospital 7,Fire Station,5.576931,-0.229362,Accra,Ghana,Under Maintenance,812
+FAC0332,Accra Hospital 41,Police Station,5.632072,-0.191909,Accra,Ghana,Operational,384
+FAC0333,Gaborone Fire Station 28,School,-24.610239,25.939214,Gaborone,Botswana,Operational,810
+FAC0334,Harare Police Station 16,Hospital,-17.866962,30.998932,Harare,Zimbabwe,Operational,777
+FAC0335,Lagos Police Station 24,Hospital,6.483531,3.423502,Lagos,Nigeria,Under Maintenance,388
+FAC0336,Lusaka Hospital 9,Hospital,-15.418787,28.317701,Lusaka,Zambia,Under Maintenance,125
+FAC0337,Nairobi Hospital 23,Park,-1.327083,36.827027,Nairobi,Kenya,Under Maintenance,904
+FAC0338,Lagos Hospital 19,Fire Station,6.513159,3.337676,Lagos,Nigeria,Operational,605
+FAC0339,Gaborone School 44,Fire Station,-24.661258,25.900039,Gaborone,Botswana,Under Maintenance,524
+FAC0340,Dar es Salaam Hospital 11,Fire Station,-6.814758,39.188303,Dar es Salaam,Tanzania,Operational,389
+FAC0341,Lusaka School 47,Fire Station,-15.378145,28.292372,Lusaka,Zambia,Operational,158
+FAC0342,Lusaka Hospital 26,Police Station,-15.353365,28.310806,Lusaka,Zambia,Under Maintenance,470
+FAC0343,Accra Fire Station 42,Park,5.567329,-0.204897,Accra,Ghana,Operational,510
+FAC0344,Accra School 26,Police Station,5.582862,-0.167468,Accra,Ghana,Under Maintenance,609
+FAC0345,Kigali Police Station 25,Police Station,-1.912423,30.051179,Kigali,Rwanda,Operational,974
+FAC0346,Harare School 38,Park,-17.857173,31.060272,Harare,Zimbabwe,Operational,995
+FAC0347,Addis Ababa School 29,Police Station,9.013731,38.714675,Addis Ababa,Ethiopia,Under Maintenance,709
+FAC0348,Addis Ababa School 41,Police Station,8.954805,38.773625,Addis Ababa,Ethiopia,Under Maintenance,828
+FAC0349,Lagos Hospital 29,Park,6.522302,3.369287,Lagos,Nigeria,Under Maintenance,576
+FAC0350,Nairobi Police Station 45,Park,-1.277007,36.858663,Nairobi,Kenya,Operational,807
+FAC0351,Kigali Police Station 11,Park,-1.989642,30.110246,Kigali,Rwanda,Under Maintenance,790
+FAC0352,Accra Fire Station 7,Hospital,5.563578,-0.214764,Accra,Ghana,Operational,476
+FAC0353,Accra Fire Station 30,Park,5.622761,-0.22189,Accra,Ghana,Operational,514
+FAC0354,Kampala Police Station 27,Hospital,0.309203,32.626588,Kampala,Uganda,Operational,376
+FAC0355,Lusaka Police Station 30,School,-15.385415,28.307647,Lusaka,Zambia,Operational,468
+FAC0356,Addis Ababa Police Station 5,Police Station,8.935071,38.778837,Addis Ababa,Ethiopia,Operational,889
+FAC0357,Accra Hospital 44,School,5.646709,-0.162915,Accra,Ghana,Operational,585
+FAC0358,Dar es Salaam Police Station 36,Fire Station,-6.746508,39.181514,Dar es Salaam,Tanzania,Under Maintenance,664
+FAC0359,Dar es Salaam School 41,Fire Station,-6.802796,39.232067,Dar es Salaam,Tanzania,Operational,480
+FAC0360,Harare Fire Station 25,Hospital,-17.804692,31.004088,Harare,Zimbabwe,Operational,611
+FAC0361,Kampala Park 12,Police Station,0.330194,32.578275,Kampala,Uganda,Under Maintenance,706
+FAC0362,Addis Ababa Park 41,Police Station,8.9903,38.76889,Addis Ababa,Ethiopia,Operational,376
+FAC0363,Accra Fire Station 40,School,5.635091,-0.166365,Accra,Ghana,Under Maintenance,960
+FAC0364,Harare Park 6,School,-17.843847,31.007367,Harare,Zimbabwe,Operational,207
+FAC0365,Accra School 33,Fire Station,5.595541,-0.223177,Accra,Ghana,Under Maintenance,453
+FAC0366,Dar es Salaam Fire Station 41,Park,-6.773011,39.222854,Dar es Salaam,Tanzania,Operational,588
+FAC0367,Dar es Salaam Fire Station 19,School,-6.823644,39.242527,Dar es Salaam,Tanzania,Operational,906
+FAC0368,Accra Hospital 32,School,5.57323,-0.19857,Accra,Ghana,Under Maintenance,438
+FAC0369,Addis Ababa Fire Station 46,Fire Station,8.979473,38.716026,Addis Ababa,Ethiopia,Operational,834
+FAC0370,Kigali Police Station 3,Police Station,-1.971588,30.040752,Kigali,Rwanda,Under Maintenance,599
+FAC0371,Addis Ababa Park 33,Hospital,8.987874,38.734548,Addis Ababa,Ethiopia,Under Maintenance,575
+FAC0372,Nairobi Fire Station 35,School,-1.237411,36.777465,Nairobi,Kenya,Operational,324
+FAC0373,Nairobi Fire Station 17,Police Station,-1.250169,36.775921,Nairobi,Kenya,Operational,814
+FAC0374,Kigali School 48,Park,-1.925159,30.09799,Kigali,Rwanda,Under Maintenance,189
+FAC0375,Harare School 14,School,-17.794622,31.040517,Harare,Zimbabwe,Under Maintenance,631
+FAC0376,Gaborone School 21,Police Station,-24.649275,25.899881,Gaborone,Botswana,Operational,158
+FAC0377,Lagos Hospital 18,School,6.544522,3.342475,Lagos,Nigeria,Operational,748
+FAC0378,Accra School 49,Fire Station,5.602663,-0.179221,Accra,Ghana,Under Maintenance,662
+FAC0379,Lagos Fire Station 29,Hospital,6.537742,3.417219,Lagos,Nigeria,Operational,432
+FAC0380,Gaborone Police Station 45,Police Station,-24.632738,25.921951,Gaborone,Botswana,Operational,909
+FAC0381,Kampala Fire Station 41,Police Station,0.382607,32.612088,Kampala,Uganda,Under Maintenance,243
+FAC0382,Lagos School 32,Police Station,6.506666,3.357565,Lagos,Nigeria,Operational,599
+FAC0383,Addis Ababa Police Station 44,Hospital,8.935197,38.770377,Addis Ababa,Ethiopia,Under Maintenance,36
+FAC0384,Kampala School 29,Fire Station,0.297664,32.628323,Kampala,Uganda,Operational,725
+FAC0385,Dar es Salaam Police Station 11,Police Station,-6.83302,39.194372,Dar es Salaam,Tanzania,Operational,400
+FAC0386,Dar es Salaam Hospital 26,Police Station,-6.769755,39.233851,Dar es Salaam,Tanzania,Under Maintenance,691
+FAC0387,Kampala Hospital 1,School,0.345277,32.54579,Kampala,Uganda,Operational,551
+FAC0388,Addis Ababa Hospital 1,Police Station,9.012314,38.806574,Addis Ababa,Ethiopia,Under Maintenance,730
+FAC0389,Dar es Salaam Fire Station 5,School,-6.804047,39.231404,Dar es Salaam,Tanzania,Operational,125
+FAC0390,Accra Police Station 20,School,5.591989,-0.155627,Accra,Ghana,Operational,676
+FAC0391,Dar es Salaam Hospital 34,Park,-6.841507,39.22333,Dar es Salaam,Tanzania,Under Maintenance,379
+FAC0392,Kigali School 27,Park,-1.925415,30.097881,Kigali,Rwanda,Operational,938
+FAC0393,Kampala School 49,Hospital,0.356553,32.570923,Kampala,Uganda,Under Maintenance,342
+FAC0394,Dar es Salaam School 18,Hospital,-6.817537,39.218428,Dar es Salaam,Tanzania,Under Maintenance,817
+FAC0395,Nairobi Police Station 14,Park,-1.275696,36.786088,Nairobi,Kenya,Under Maintenance,322
+FAC0396,Nairobi School 32,Fire Station,-1.325115,36.817181,Nairobi,Kenya,Operational,560
+FAC0397,Nairobi Police Station 21,School,-1.297705,36.85112,Nairobi,Kenya,Under Maintenance,394
+FAC0398,Gaborone School 49,Fire Station,-24.582763,25.950184,Gaborone,Botswana,Operational,621
+FAC0399,Kampala Hospital 17,School,0.301579,32.538567,Kampala,Uganda,Under Maintenance,538
+FAC0400,Lusaka Park 50,Fire Station,-15.395168,28.313045,Lusaka,Zambia,Operational,304

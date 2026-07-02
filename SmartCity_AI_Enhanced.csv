@@ -1,0 +1,128 @@
+FacilityID,FacilityName,Category,Latitude,Longitude,City,Country,Status,Capacity,ObjectId,SHAPE,AI_Analysis,Risk_Level
+FAC0001,Kigali Hospital 48,Park,-1.984917,30.004226,Kigali,Rwanda,Under Maintenance,742,1,"{'x': 3340055.159966299, 'y': -221004.1608843729, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Asset recorded as “Kigali Hospital 48” is categorized as a Park in Kigali, Rwanda; capacity 742; current status: Under Maintenance. There is a likely data-classification mismatch between name (hospital) and category (park).
+
+Risk:
+- Safety hazards and liability during maintenance (public ingress to work zone).
+- Misclassification causing navigation/dispatch errors (e.g., EMS routing to a park or park-goers to a hospital), degrading wayfinding and emergency response.
+- Service displacement: if a park, overflow to nearby parks; if a hospital, reduced healthcare access and longer response/transfer times.
+- Accessibility issues (non-ADA detours), reputational risk, and data quality degradation across dependent apps.
+
+Recommendation:
+- Immediately verify true facility type with asset owner; correct GIS attributes (category/POI type), add aliases, and document change; set public status to “Temporarily Closed—Under Maintenance” and capacity to 0 during works.
+- Geofence the site; update pedestrian/vehicular routing and closure polygons; post on city data portals and push notifications with maintenance window and contacts.
+- If a park: activate surge management at nearby parks (occupancy monitoring, temporary amenities, stewards/security, cleaning); monitor crowding via counters/CCTV.
+- If a hospital: coordinate with health authorities/EMS to reroute patients and ambulances; update dispatch maps and signage; provide clear patient redirection.
+- Implement work-zone safety (barriers, lighting, ADA-compliant detours, multilingual signage); schedule inspections and reopen only after safety sign-off.
+- Run a citywide QA/QC to flag similar name-category conflicts; log metadata changes and set automated alerts for future inconsistencies.",Low Risk
+FAC0002,Kampala Clinic 3,Hospital,0.282591,32.539726,Kampala,Uganda,Operational,77,2,"{'x': 3622305.7288726447, 'y': 31458.013764495623, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Kampala Clinic 3 is an operational 77-bed hospital in Kampala, Uganda, serving an urban catchment and functioning as a critical node for emergency and maternal-child care; resilience of access routes and essential utilities is key to continuity of service.
+
+Risk:
+Urban flash flooding from clogged drainage and wetland proximity; severe traffic congestion delaying ambulances and referrals; grid power and municipal water unreliability; infectious-disease and mass-casualty surges exceeding 77-bed capacity; medical waste and vector proliferation; ICT/telecom outages disrupting coordination; security and crowd-control pressures during peak demand.
+
+Recommendation:
+Geo-verify the site and overlay flood/terrain/drainage and historical flood extents to confirm exposure; if at risk, raise/lift critical equipment, improve perimeter drainage, install backflow preventers, and stage portable flood barriers. Map 15/30-minute catchments with live traffic; designate primary/secondary ambulance routes with KCCA signal priority and clearway enforcement, plus signed detours. Strengthen utilities: N+1 generators plus solar PV with batteries and 72-hour fuel; 48–72-hour potable water storage with onsite treatment or borehole; dual ISPs with automatic failover. Implement surge and referral protocols: real-time bed and oxygen dashboards; MoUs with nearby hospitals; pre-identified surge spaces/tents; triage flow and an isolation/fever area; stockpiles of PPE and oxygen. Improve WASH and waste: reliable sanitation, hand hygiene points, compliant autoclave/incinerator and segregation, and vector control around drains. Deploy IoT monitoring for fridge temps, power quality, and nearby drain water levels; integrate alerts with KCCA/MoH and community SMS. Enhance safety and security with lighting, CCTV, controlled access, and crowd management; conduct regular evacuation and mass-casualty drills. Maintain an updated GIS of facility assets, hazards, and supply routes; integrate with HMIS/DHIS2 and OpenStreetMap; review risks quarterly and after major weather events.",Low Risk
+FAC0003,Lagos Clinic 15,University,6.538683,3.428709,Lagos,Nigeria,Operational,827,3,"{'x': 381682.1399583142, 'y': 729467.9838047873, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Lagos Clinic 15 is listed as a University, operational, capacity 827, in Lagos, Nigeria; situated in a dense coastal megacity with recurrent flooding and congestion, it requires resilient access, utilities, and accurate GIS records to support safe, continuous operations.
+
+Risk:
+Data inconsistency (facility name suggests clinic while category is university) leading to misrouting and planning errors; high pluvial/coastal flood exposure and poor drainage; grid power instability and fuel supply volatility; severe traffic congestion hindering emergency response; heat stress/urban heat island; security and crowd-management challenges; potential water and sanitation service disruptions during outages.
+
+Recommendation:
+Verify and correct metadata (name/category) and capture precise geocoordinates; perform a site-specific multi-hazard assessment (flood depth/elevation, drainage capacity, stormwater pathways) and implement measures such as elevating critical equipment, perimeter drainage, backflow preventers, and deployable flood barriers; ensure redundancy for power and water (solar PV + batteries, maintained generator and fuel plan, on-site storage/borehole) and ICT (dual ISPs); develop GIS-based access and evacuation routes integrated with Lagos traffic/EOC systems, and improve multimodal access and wayfinding; add sensors for rainfall/water level and occupancy; mitigate heat with shade trees and cool roofs; strengthen security/CCTV and controlled entry; maintain compliance with Lagos State building/fire codes, conduct regular drills, and keep the facility current in the city’s GIS asset registry.",Low Risk
+FAC0004,Dodoma Clinic 22,Park,-6.218123,35.824754,Dodoma,Tanzania,Under Maintenance,154,4,"{'x': 3987993.3730742903, 'y': -693561.0916398689, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+- Dodoma Clinic 22 is listed as a Park in Dodoma, Tanzania, capacity 154, status Under Maintenance. The name suggests a clinic, indicating a probable data classification/naming mismatch; public access likely restricted during works.
+
+Risk:
+- Misrouting and misinformation due to category/name mismatch (clinic vs park), impacting emergency response, citizen navigation, and dashboards.
+- Safety hazards at the site during maintenance (open trenches, equipment), liability exposure.
+- Reduced park availability leading to overcrowding at nearby parks, heat-stress risk in warm periods.
+- Service continuity risk if this is actually a clinic and not a park.
+- Operational inefficiencies for city services (waste, patrols) if GIS layers are outdated.
+
+Recommendation:
+- Immediately audit and correct facility metadata in GIS/asset registry: confirm true facility type, standardize name, category, and tags; assign/confirm unique asset ID.
+- Update status and maintenance window across public maps and city apps; push temporary closure/partial-capacity alerts to wayfinding, emergency dispatch, and waste-routing systems; reflect changes in OpenStreetMap and major map providers.
+- Enforce site safety: perimeter fencing, clear multilingual signage, night lighting, supervised access, and ADA-compliant detours; document permits.
+- Provide alternatives: publish 2–3 nearest parks with current capacities and directions; monitor crowding with footfall or CCTV and adjust opening hours accordingly.
+- If confirmed to be a clinic, trigger continuity-of-care plan (patient diversion, transport, pharmacy coverage) and correct the GIS category immediately.
+- Track works in CMMS with geotagged progress photos; on completion, perform safety and accessibility inspection, update as-built GIS layers, and validate capacity; consider resilience upgrades (shade, water points, lighting/CCTV).",Low Risk
+FAC0005,Kampala Clinic 7,Library,0.403199,32.599096,Kampala,Uganda,Operational,797,5,"{'x': 3628914.7670410415, 'y': 44884.277825874204, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Operational facility in Kampala, Uganda, recorded as a Library with capacity 797; facility name (“Kampala Clinic 7”) suggests a potential category mismatch. No geospatial coordinates or access attributes provided, limiting integration into citywide GIS analyses.
+
+Risk:
+- Misclassification could cause misrouting, emergency response delays, and planning/resource allocation errors.
+- Unverified capacity may skew demand modeling and safety planning.
+- Lack of precise location/access data hinders assessments of connectivity, catchment, and exposure to common urban hazards (e.g., congestion, flooding) and limits evacuation planning.
+
+Recommendation:
+- Perform a data quality audit: verify facility type (library vs clinic) and confirm capacity; assign a unique ID.
+- Capture precise coordinates, entrances, access roads, nearest transit stops, and ADA/Accessibility attributes; add opening hours and contact.
+- Update official registries and maps with the corrected category and metadata; sync with emergency services datasets.
+- Run network accessibility, catchment, and basic hazard screening; develop crowd/egress plans sized to capacity.
+- If verified as a library: implement wayfinding and occupancy monitoring; if a clinic: correct classification and ensure health regulatory compliance.",Low Risk
+FAC0006,Johannesburg School 60,Clinic,-26.271492,28.014209,Johannesburg,South Africa,Planned,683,6,"{'x': 3118527.480856342, 'y': -3032745.4318765784, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Planned clinic “Johannesburg School 60” in Johannesburg, South Africa, with a stated capacity of 683; intended to expand local healthcare access pending site confirmation, zoning, and service integration.
+
+Risk:
+Possible land-use/zoning mismatch suggested by the “School” naming; demand and capacity misestimation; delays from permits, funding, and procurement; inadequate utility capacity (power, water, wastewater) and load-shedding impacts; limited multimodal access and potential traffic congestion; exposure to flood/crime hotspots; community resistance if engagement is weak.
+
+Recommendation:
+Verify land ownership, land-use rights, and correct facility naming/classification; perform a catchment analysis (15–30 minute walk/drive/transit) to confirm need and right-sizing of 683 capacity; run a site-suitability and hazard overlay (floodlines, slope, soils, noise, crime) and an access audit (roads, sidewalks, public transport); coordinate early with City Power/Joburg Water for capacity and install resilience (solar PV, backup generation, water storage); apply CPTED/security measures and universal design; phase construction/commissioning with clear O&M plan; integrate referrals with nearby hospitals/EMS and establish KPIs for utilization and outcomes.",Low Risk
+FAC0007,Harare Fire Station 46,School,-17.897868,30.989964,Harare,Zimbabwe,Under Maintenance,131,7,"{'x': 3449787.01218188, 'y': -2025597.6281825595, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Harare Fire Station 46 in Harare, Zimbabwe is recorded as a School with capacity 131 and is currently under maintenance, implying reduced or suspended service and potential displacement of learners within its catchment.
+
+Risk:
+Service disruption for 131 learners; on-site safety hazards during works; spillover overcrowding at nearby schools and on transport routes; impeded access for emergency services; heightened vulnerability to seasonal flooding if drainage is affected; data inconsistency (facility name suggests fire station while categorized as school) risking misallocation of resources and misrouting.
+
+Recommendation:
+Verify and correct the facility’s classification in GIS and communicate the maintenance timeline; arrange temporary learning spaces and transport, coordinating with nearby schools to absorb demand; enforce a secure work perimeter with clear signage and contractor safety protocols; maintain clear emergency access routes; check and improve site drainage, power, and water contingencies; perform a pre-reopening safety and compliance audit and promptly update the facility status in city systems.",Low Risk
+FAC0008,Abuja School 25,Park,9.069046,7.452058,Abuja,Nigeria,Operational,429,8,"{'x': 829559.3019219408, 'y': 1013803.781972373, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Abuja School 25 is registered as a Park in Abuja, Nigeria, with an operational status and a stated capacity of 429. The facility name suggests a possible metadata mismatch (school vs. park), and precise geolocation/boundary data were not provided.
+
+Risk:
+- Data quality mismatch could mislead emergency routing, maintenance assignments, and public information.
+- Seasonal flooding and erosion common in Abuja may threaten assets and users if the park lies in a low-lying catchment or near drainage channels.
+- Heat stress/urban heat island effects due to limited shade; potential for high WBGT during dry season.
+- Security/safety vulnerabilities if lighting, visibility (CPTED), and surveillance are inadequate.
+- Overcrowding and egress bottlenecks at the 429-user capacity during peak use/events.
+- Traffic-pedestrian conflicts if access routes and crossings are not protected; limited universal accessibility.
+- Vector-borne disease risk from standing water; sanitation and waste accumulation issues.
+- Dry-season grass/brush fire risk.
+
+Recommendation:
+- Verify and correct metadata: confirm category vs. name, assign a unique asset ID, capture precise coordinates, digitize park boundary, and sync with the city asset registry and emergency response layers.
+- Conduct GIS-based risk screening: overlay 5–10 m DEM, flood-prone zones, drainage networks, and proximity to waterways; map 100 m and 500 m buffers to assess road exposure, sensitive receptors, and service catchment.
+- Implement drainage and flood mitigation where indicated: permeable paths, bioswales/rain gardens, adequate outfalls, and a storm event operations plan; remove standing water sources.
+- Heat mitigation: target 30–40% tree canopy coverage, add shade structures over high-use areas, drinking fountains, and cool surfaces; integrate heat alert signage.
+- Safety and security: ensure multiple egress routes sized for 429 users, marked muster points, capacity signage, 15–20 lux pathway lighting, CCTV where appropriate, clear sightlines (CPTED), and routine patrols.
+- Access and mobility: provide continuous sidewalks, safe crossings (raised/zebra), tactile paving/ramps, bicycle parking, and wayfinding; connect to nearest public transport stops.
+- Fire and maintenance: manage dry-season vegetation, maintain extinguishers/hydrants if applicable, increase litter bins and scheduled waste pickup, and perform regular facility inspections.
+- Monitoring and engagement: install people counters and simple environmental sensors, enable community reporting, and schedule annual GIS audits to update hazards, usage, and condition.
+- Equity and planning: run a 500 m service-area analysis to check park accessibility for nearby neighborhoods and inform programming or expansion if deficits are found.",Low Risk
+FAC0009,Harare Fire Station 43,Park,-17.792909,31.062868,Harare,Zimbabwe,Operational,673,9,"{'x': 3457902.6483386722, 'y': -2013323.0774408288, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Facility “Harare Fire Station 43” is recorded as Category: Park in Harare, Zimbabwe, Capacity 673, Status Operational. The name-category mismatch suggests a data integrity issue that can impact emergency services and urban analytics.
+
+Risk:
+- Misclassification may misroute emergency responders and distort service coverage, response-time modeling, and hydrant/network planning.
+- Public-facing maps could mislead citizens (expecting a park vs. an emergency facility), affecting wayfinding and risk communication.
+- Capacity 673 is ambiguous (crew/apparatus vs. visitor/shelter capacity), risking overcrowding or under-provisioning in incidents or evacuations.
+- Downstream systems (CAD/AVL, 911/112 dispatch, asset management, land-use analytics) may inherit errors, affecting funding, maintenance, and compliance.
+- If it is a park co-located with a fire station, conflating two assets can break access control, safety buffers, and evacuation routing.
+
+Recommendation:
+- Verify ground truth: Cross-check with City of Harare Fire Brigade registry and site validation; confirm whether this is a fire station, a park, or co-located assets.
+- Correct attributes: If a fire station, change Category to “Emergency Service > Fire Station”; if a park, rename to the park’s official name and create a separate record for the fire station.
+- Clarify capacity: Define capacity type (e.g., staff, apparatus bays, daily visitors, shelter capacity) and adjust the numeric value accordingly.
+- Update geometry: Ensure accurate point and polygon footprints; add access points, egress routes, hydrant locations, and service area isochrones (e.g., 4–8 minutes).
+- Integrate operational data: Add contact info, operating hours, apparatus inventory (if a station) or amenities/safety assets (if a park); sync with dispatch and asset systems.
+- QA/QC: Apply automated rules (name–category consistency, amenity–category checks) and publish a change log to propagate updates to all dependent datasets (NSDI, OSM, internal maps).",Low Risk
+FAC0010,Dodoma Fire Station 11,University,-6.182287,35.829924,Dodoma,Tanzania,Planned,754,10,"{'x': 3988568.8948416915, 'y': -689548.3742219008, 'spatialReference': {'wkid': 102100, 'latestWkid': 3857}}","Summary:
+Planned facility “Dodoma Fire Station 11” in Dodoma, Tanzania; the dataset lists Category: University and Capacity: 754, which likely indicates a metadata error. Assuming it is a fire station, it is intended to expand emergency coverage for the growing capital and will depend on optimal siting, reliable water supply, and robust road and communications integration.
+
+Risk:
+Metadata mismatch (category and capacity) may distort planning, budgeting, and GIS analyses; suboptimal siting could yield slow response times due to congestion or limited egress; insufficient hydrant density, pressure, or drought resilience could impair firefighting; seasonal flooding may block access if drainage is inadequate; unreliable grid power or telecom could disrupt dispatch; land tenure, permitting, and community resistance may delay delivery; budget and supply chain volatility may impact timelines and specifications; staffing and training pipelines may lag commissioning.
+
+Recommendation:
+Validate and correct the facility category and capacity fields; define operational capacity as number of bays, apparatus, and on-duty staff. Run GIS network analysis to site the station within a 5–7 minute drive-time to high-risk clusters (dense housing, markets, government precincts, fuel/industrial sites). Select a parcel with dual road access, all-weather pavement, and outside mapped flood-prone areas. Ensure redundant water (mapped hydrants, pressure testing, 200-500 m3 on-site storage, borehole, booster pumps) and redundant power/communications (dual grid feed, generator, solar plus battery, fiber plus radio). Include training tower, decontamination, and hazmat capability; integrate with the national emergency dispatch system and publish live response-time dashboards. Complete ESIA, secure land title, and engage stakeholders; phase procurement to local market conditions and establish KPIs for response time, availability, and coverage; maintain a live GIS layer of hydrants, risk scores, and isochrones for continuous optimization.",Low Risk
